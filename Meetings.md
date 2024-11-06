@@ -1,1 +1,1 @@
-[First Standup(FirstStandup)
+[FirstStandup(First Standup)
