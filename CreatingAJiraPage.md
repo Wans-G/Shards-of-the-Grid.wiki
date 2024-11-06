@@ -32,9 +32,35 @@
 ![image](https://github.com/user-attachments/assets/54d24c82-cafe-4a89-a96a-5be8b99dc3a2)
 
 
-## Configuring your project
+## Configuring your project to work with GitHub
 
-### Make sure that you add your Teammates and the Instructor / TAs to the project.
+### 1 Go to Project Settings on the left
+![image](https://github.com/user-attachments/assets/b4aee911-89fe-4115-a71d-4e09c8c5022b)
+
+### 2 Go to toolchain
+![image](https://github.com/user-attachments/assets/38383798-6845-4dd1-80fe-a5069df37497)
+
+### 3 Select Github for Jira
+![image](https://github.com/user-attachments/assets/1086729d-755e-47fd-8823-472e2d273221)
+
+### 4 "Get it now"
+![image](https://github.com/user-attachments/assets/fab6a742-46ad-4507-89c2-42fa94434ed3)
+
+### 5 Configure the app now
+![image](https://github.com/user-attachments/assets/f7008539-6c86-4c2b-ae83-7273de5df7ba)
+
+### 6 Continue
+![image](https://github.com/user-attachments/assets/7d5aee48-131b-4f9c-84b9-79caa50e2986)
+
+### 7 Make Sure GitHub cloud is selected, click Next
+![image](https://github.com/user-attachments/assets/43d8168a-7111-4ca7-aed1-cfdf9f155de0)
+
+### 8 Authorize Jira (Browser may block popup)
+![image](https://github.com/user-attachments/assets/cf3adc6d-23a9-49f6-bb7e-fab5f226a745)
+
+### 9 Oh No
+![image](https://github.com/user-attachments/assets/636b7d8e-48de-4737-a9a9-88623801678b)
+
 
 
 ### 
