@@ -1,6 +1,6 @@
 # How to create and set up a Jira Project
-
-### 1 Create a New Project using the dropdown
+## A Guide
+# 1 Create a New Project using the dropdown
 
 ![image](https://github.com/user-attachments/assets/4cf18b9e-fba7-47c2-af7b-3065ea9e1fc4)
 
@@ -32,7 +32,29 @@
 ![image](https://github.com/user-attachments/assets/54d24c82-cafe-4a89-a96a-5be8b99dc3a2)
 
 
-## Configuring your project to work with GitHub
+
+# Configuring your project for Agile
+This is mostly already done, but there are a few steps you can take to make sure that your velocity charts are set up correctly
+
+
+### 1 Go to Project Settings on the left
+![image](https://github.com/user-attachments/assets/b4aee911-89fe-4115-a71d-4e09c8c5022b)
+
+### 2 Go to features
+![image](https://github.com/user-attachments/assets/c244088a-b4bf-429c-9414-84b227f12ce0)
+
+### 3 Scroll down and turn on Reports
+![image](https://github.com/user-attachments/assets/584af2f3-0f0d-498b-90db-d08280c0eeb3)
+
+### 4 Go back to project
+![image](https://github.com/user-attachments/assets/f5c8483e-383b-44e6-bce0-6ab6eb596d2d)
+
+You should be all set up now. Make sure that your stories are set up with Story Point estimation. You may want to play around with different Issue types. 
+
+
+
+
+# Configuring your project to work with GitHub
 
 ### 1 Go to Project Settings on the left
 ![image](https://github.com/user-attachments/assets/b4aee911-89fe-4115-a71d-4e09c8c5022b)
