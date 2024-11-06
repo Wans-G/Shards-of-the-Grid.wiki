@@ -18,3 +18,4 @@ Delegated First Sprint Roles
     - Team Rep: Cody
 
 
+Discussed meeting over Teams tonight
