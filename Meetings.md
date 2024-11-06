@@ -8,3 +8,13 @@
 2.) Coordinate a time to meet tonight and tomorrow to complete the deliverables for this Friday.
 
 ### Minutes
+
+Discussed Meeting Time.
+Discussed Meeting with Customer to get members up to speed
+Delegated First Sprint Roles
+    - Scrum Master: Bradley
+    - Client Rep: Jerry
+    - GitHub Lead: Ziad
+    - Team Rep: Cody
+
+
