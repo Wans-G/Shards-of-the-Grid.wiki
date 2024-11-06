@@ -4,7 +4,7 @@ On the right side, you will see the "backlog" go there and you will see the spri
 
 To create a new sprint, click "New Sprint"
 
-3 Creating an Issue / Story
+# Creating an Issue / Story
 To create a new issue, click new issue. 
 ![image](https://github.com/user-attachments/assets/f0a32be5-f2bb-417d-989c-397c198452df)
 
