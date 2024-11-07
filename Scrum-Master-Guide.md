@@ -48,5 +48,9 @@ You can configure stories to also have timelines and dependencies. Doing so will
 
 
 
+These tools may be helpful:
+https://www.atlassian.com/agile/tutorials
+https://www.youtube.com/playlist?list=PLaD4FvsFdarSMw1gauTdC3q1PUsv3AZg6
+
 
 
