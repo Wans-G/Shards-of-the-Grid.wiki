@@ -14,6 +14,58 @@ Delegated First Sprint Roles
     - Client Rep: Jerry
     - GitHub Lead: Ziad
     - Team Rep: Cody
+Discussed meeting over Teams tonight hop on when you can
 
+---
+# Project Kickoff and Jira Setup
+### Minutes
+**Date:** November 6, 2024  
+**Time:** 1:07 am  
+**Attendees:** Bradley Johnson, Sheng Wang, Ziad Hasabrabu, Cody Allison, Yusuf Halim
+- **Discussed Meeting Time:** Established schedule and discussed future meeting coordination.
+- **Customer Meeting Recap:** Reviewed key points from the customer meeting to bring all team members up to speed.
+- **Role Delegation for First Sprint:**
+  - **Scrum Master:** Bradley
+  - **Client Representative:** Jerry
+  - **GitHub Lead:** Ziad
+  - **Team Representative:** Cody
+- **Game World Structure:** 
+  - Discussed the design of the game world: each tile will feature a randomly generated image upon world initialization, with types like mountains, rivers, villages, and castles.
+  - Players will interact with the AI for role-playing experiences upon entering a tile, with image generation available as a paid feature.
 
-Discussed meeting over Teams tonight _ hop on when you can
+- **Terrain Generation and Accessibility:**
+  - Sheng raised questions on terrain generation and obstacles.
+  - Bradley suggested all areas remain passable, introducing high-risk zones through prompt engineering.
+
+- **Map Size and Expansion Options:**
+  - Confirmed an initial grid size of 6x6, expandable through paid features.
+  - Additional monetization options include teleportation, character image customization, and map expansion.
+
+- **AI-Driven Game Mechanics:**
+  - Team agreed to offload complex game logic to the AI, allowing it to generate formatted responses for player stats, items, and actions, facilitating server-side tracking.
+
+- **Quest and Event Generation:**
+  - Proposed that quests be generated at world creation, with AI tracking and adapting as players progress.
+  - No definitive game end, supporting continuous play.
+
+- **API Key Management:**
+  - Discussed the possibility of using a single shared API key for billing simplicity, with potential consultation with Jocelyn on future configurations.
+
+- **User Data Persistence and Continuity:**
+  - Agreed to store player status and inventory on the server to manage AI memory limits.
+  - Discussed the option to save the last AI prompt to maintain continuity for returning players.
+
+- **Project Summary and User Stories:**
+  - Reviewed the draft project summary to guide user story creation.
+  - Identified key points for user stories, focusing on purchasing options and game interactions.
+  - Plan established to populate initial user stories in JIRA for further development.
+
+- **Next Steps:**
+  - Yusuf and Cody to review and contribute to the project summary draft.
+  - Finalize user stories for submission and feedback.
+
+ Action Items
+- **Project Summary:** Finalize and condense for submission.
+- **User Stories:** Populate initial user stories in JIRA based on discussed features.
+
+---
