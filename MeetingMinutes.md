@@ -1,5 +1,3 @@
-# #Meeting Minutes
-
 # Standup 11/6
 ## Cody, Bradley, Ziad, Jerry Won, Jusif has work and could not make it
 ### Agenda:
