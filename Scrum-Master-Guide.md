@@ -6,18 +6,23 @@ To create a new sprint, click "New Sprint"
 
 # Creating an Issue / Story
 To create a new issue, click new issue. 
+
 ![image](https://github.com/user-attachments/assets/f0a32be5-f2bb-417d-989c-397c198452df)
 
 When you create an issue, you can add assign it to someone by clicking on the person icon
+
 ![image](https://github.com/user-attachments/assets/c407f6d6-ac47-4f9d-bf12-3b09c509d3a6)
 
 All Issues start as 'unassigned" unless they are cloned.
 
 Story points can be added by expanding on a story
+
 ![image](https://github.com/user-attachments/assets/423478ea-f650-4187-9ba7-7c7d0e39dbec)
 
 To Open it up more, you will need to click where it says SHARDS-1 in this example:
+
 ![image](https://github.com/user-attachments/assets/4132a627-88c9-441b-875f-384327175142)
+
 That is the Jira Ticket Number associated with that story/issue they are unique. 
 
 You can add a description, and many other things from this page
