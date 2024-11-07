@@ -18,6 +18,13 @@ Discussed meeting over Teams tonight hop on when you can
 
 ---
 # Project Kickoff and Jira Setup 11/6
+### Agenda:
+- Go in depth about customer meeting results to catch all team members up to speed
+- Set up Jira Page
+- Give Crash Course on Jira
+- get rough draft of project summary and outline
+- Begin user story creation process, make sure everyone knows what they are doing
+
 ### Minutes
 **Date:** November 6, 2024   
 **Attendees:** Bradley Johnson, Sheng Wang, Ziad Hasabrabu, Cody Allison, Yusuf Halim
