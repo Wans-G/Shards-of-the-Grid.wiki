@@ -17,10 +17,9 @@ Delegated First Sprint Roles
 Discussed meeting over Teams tonight hop on when you can
 
 ---
-# Project Kickoff and Jira Setup
+# Project Kickoff and Jira Setup 11/6
 ### Minutes
-**Date:** November 6, 2024  
-**Time:** 1:07 am  
+**Date:** November 6, 2024   
 **Attendees:** Bradley Johnson, Sheng Wang, Ziad Hasabrabu, Cody Allison, Yusuf Halim
 - **Discussed Meeting Time:** Established schedule and discussed future meeting coordination.
 - **Customer Meeting Recap:** Reviewed key points from the customer meeting to bring all team members up to speed.
