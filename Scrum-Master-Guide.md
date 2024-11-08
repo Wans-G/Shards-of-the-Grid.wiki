@@ -75,10 +75,22 @@ ___
 
 When an issue is ready to be included in an upcoming sprint, follow these steps:
 
-1. **Assign a Team Member**: Open the issue and select an **Assignee** from your team, assigning it to a specific team member responsible for the task.
-2. **Set Story Points**: Determine the story points for this issue, then add the appropriate **Story Points** tag (e.g., `SP: 1`, `SP: 2`).
-3. **Update Milestone**: Change the **Milestone** field from "Backlog" to the **current sprint milestone**.
-4. **Update State if Needed**: Confirm the issue is still marked as `State: To Do` or update to `State: In Progress` if work has started.
+1. **Assign a Team Member**: Open the issue
+![image](https://github.com/user-attachments/assets/54448e8b-aa49-4c08-8211-583837e755e5)
+
+2. Then, select an **Assignee** from your team, assigning it to a specific team member responsible for the task.
+
+![image](https://github.com/user-attachments/assets/410f3378-f8d0-4ece-b7ef-7fbd5d531cd2)
+
+3. **Set Story Points**: Determine the story points for this issue, remove the **SP: UNSIZED** tag, then add the appropriate **Story Points** tag (e.g., `SP: 1`, `SP: 2`).
+
+![image](https://github.com/user-attachments/assets/ebb395ed-2259-4d7a-ada2-832f82ae81b6)
+
+4. **Update Milestone**: Change the **Milestone** field from "Backlog" to the **current sprint milestone**.
+
+![image](https://github.com/user-attachments/assets/c671ad98-0e2b-49bb-a6a1-3f7193ec0fbd)
+
+5. **Update State if Needed**: Confirm the issue is still marked as `State: To Do` or update to `State: In Progress` if work has started.
 
 ___
 
@@ -156,6 +168,6 @@ ___
 ___
 
 ## Section 7: Additional Tips
-- **Categorize Issues by Feature**: Use the feature tags you’ve created (e.g., `Feature: Landing Page`, `Feature: User Profile Page`) to group related user stories and bugs.
+- **Categorize Issues by Feature**: Use the feature tags you’ve created (e.g., `Feature: Landing Page`, `Feature: User Profile Page`) to group related user stories and bugs. To create a new feature, simply create a new tag formatted in teh same way as the others (e.g., `Feature: Feature Name`).
 - **Monitor Sprint Progress**: Regularly check the Milestone page to see which issues are completed and which remain open, adjusting priorities as needed.
   
