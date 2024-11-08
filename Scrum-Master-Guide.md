@@ -16,6 +16,7 @@
    - You can track the progress of each sprint directly in the Milestone view.
 ![image](https://github.com/user-attachments/assets/a0c14cc2-e103-489b-9332-9b4215f64a71)
 
+___
 
 ## Section 2: Creating Issues Using Templates
 
@@ -38,21 +39,27 @@ Follow these steps to create a new issue and prepare it for Agile tracking:
 
 ## Step 3: Set Initial Fields
 1. **Milestones**: In the “Milestone” dropdown, select **Backlog** to categorize the issue as a task that hasn’t yet been assigned to a sprint.
+
 ![image](https://github.com/user-attachments/assets/24f460cf-3ef2-4738-a762-fc8411e695b3)
 
 2. **Assignee**: Leave the issue assigned to **No one** until it's ready to be moved to a sprint.
+
 ![image](https://github.com/user-attachments/assets/e347d0e9-1291-4e9a-af14-c14c40ab394b)
 
 3. **Feature Tag**: On the right sidebar, select the appropriate feature tag (e.g., `Feature: Database`, `Feature: Game Page`) that corresponds with this story’s functionality.
+
 ![image](https://github.com/user-attachments/assets/7033417d-68ef-4090-85bd-9751b676e669)
 
-4. **State**: Set the state to **To Do** by adding the `State: To Do` tag.
+4. **State**: Set the state to **To Do** by adding the `State: To Do` tag.\
+
 ![image](https://github.com/user-attachments/assets/c55b98f0-76b7-482e-bf76-e93102ff5391)
 
-5. **Story Points**: Set the **Story Points** tag to **SP: UNSIZED** until the issue is moved to a sprint.
+5. **Story Points**: Set the **Story Points** tag to **SP: UNSIZED** until the issue is moved to a sprint
+
 ![image](https://github.com/user-attachments/assets/5d16addf-2818-4305-9ee0-d101f093fe41)
 
 6. Priority: Set the priority to **Priority: Normal** for most stories. 
+
 ![image](https://github.com/user-attachments/assets/ce9482ad-0977-4db3-8846-6115f3a819bb)
 
 7.) Preview the issue to ensure that the markdown is formatted correctly.
@@ -60,6 +67,9 @@ Follow these steps to create a new issue and prepare it for Agile tracking:
 
 6. **Create**: Once all the fields are set, click **Submit New Issue**.
 ![image](https://github.com/user-attachments/assets/32e53547-1907-4c27-8849-a2abfef00b18)
+
+___
+
 
 # Section 3: Moving an Issue into a Sprint
 
@@ -69,6 +79,8 @@ When an issue is ready to be included in an upcoming sprint, follow these steps:
 2. **Set Story Points**: Determine the story points for this issue, then add the appropriate **Story Points** tag (e.g., `SP: 1`, `SP: 2`).
 3. **Update Milestone**: Change the **Milestone** field from "Backlog" to the **current sprint milestone**.
 4. **Update State if Needed**: Confirm the issue is still marked as `State: To Do` or update to `State: In Progress` if work has started.
+
+___
 
 
 ### Section 4: User Stories Template
@@ -86,6 +98,8 @@ _As a user, I want to be able to filter search results by date, so that I can qu
 
 1. **Tag the Issue**: Apply the relevant `Feature` tag (e.g., `Feature: Database` or `Feature: Game Page`).
 2. **Assign Story Points**: Add the appropriate `SP: [value]` tag (e.g., `SP: 3`) to estimate effort.
+
+___
 
 ### Section 5: Bug Reports Template
 For bug-related issues, follow this structured template:
@@ -133,9 +147,13 @@ For bug-related issues, follow this structured template:
 1. **Tag the Issue**: Use `type: bug` or any other relevant `type` tag.
 2. **Add Priority**: Add `Priority: High`, `Priority: Normal`, or `Priority: Low` based on urgency.
 
+___
+
 ## Section 6: Tracking Progress and Updating Issues
 - **Update State**: Change issue state tags (e.g., `State: In Progress`, `State: Complete`) as the team works through each sprint.
 - **Use Comments for Updates**: Add comments to issues for significant updates or link related issues in comments.
+
+___
 
 ## Section 7: Additional Tips
 - **Categorize Issues by Feature**: Use the feature tags you’ve created (e.g., `Feature: Landing Page`, `Feature: User Profile Page`) to group related user stories and bugs.
