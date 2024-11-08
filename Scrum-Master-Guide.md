@@ -1,56 +1,143 @@
-# Creating a Sprint
+# Managing Sprints with GitHub Milestones and Issue Templates
 
-On the right side, you will see the "backlog" go there and you will see the sprints stacked from top to bottom in chronological order.
+## Section 1: Setting Up Sprints with Milestones
+1. **Create a New Milestone**:
+   - Navigate to the “Milestones” tab in GitHub Issues.
+![image](https://github.com/user-attachments/assets/75fcf8b6-f8c9-422b-9576-34e394609ea0)
+   - Click “New Milestone” and name it based on the sprint, e.g., "Sprint 1."
+![image](https://github.com/user-attachments/assets/cfaaee9e-97bd-4e64-80fa-62efeca8d143)
+   - Set a due date to define the sprint timeline, then click “Create Milestone.”
+![image](https://github.com/user-attachments/assets/0142105b-0912-4072-a2ce-26928c5aa32f)
 
-To create a new sprint, click "New Sprint"
+2. **Adding Issues to a Milestone**:
+   - Go to each issue you want to add to the sprint and select the Milestone dropdown to choose the relevant sprint.
+![image](https://github.com/user-attachments/assets/93861a31-b129-4e20-b068-02b704f3a436)
 
-# Creating an Issue / Story
-To create a new issue, click new issue. 
-
-![image](https://github.com/user-attachments/assets/f0a32be5-f2bb-417d-989c-397c198452df)
-
-When you create an issue, you can add assign it to someone by clicking on the person icon
-
-![image](https://github.com/user-attachments/assets/c407f6d6-ac47-4f9d-bf12-3b09c509d3a6)
-
-All Issues start as 'unassigned" unless they are cloned.
-
-Story points can be added by expanding on a story
-
-![image](https://github.com/user-attachments/assets/423478ea-f650-4187-9ba7-7c7d0e39dbec)
-
-To Open it up more, you will need to click where it says SHARDS-1 in this example:
-
-![image](https://github.com/user-attachments/assets/4132a627-88c9-441b-875f-384327175142)
-
-That is the Jira Ticket Number associated with that story/issue they are unique. 
-
-You can add a description, and many other things from this page
-![image](https://github.com/user-attachments/assets/a387cbc8-a432-4457-a400-19a937315b55)
-
-The Parent field lets you categorize related issues. By default,parent issues are called "Epics"
-![image](https://github.com/user-attachments/assets/a79edd5a-170e-4612-bcc5-c04bf15a00cb)
-
-If you have created Epics, then you can add them as a parent to a story here like this:
-![image](https://github.com/user-attachments/assets/a0f92850-848a-4871-b5e9-0ecde4e3e908)
+   - You can track the progress of each sprint directly in the Milestone view.
+![image](https://github.com/user-attachments/assets/a0c14cc2-e103-489b-9332-9b4215f64a71)
 
 
-# Creating Epics
-To create a new Epic to contain/categorize stories (perhaps an epic on our team represents a feature) go to the timeline on the left side.
-From this page, you can see that you can add new epics using the text area that says "What needs to be done?"
-![image](https://github.com/user-attachments/assets/db7a5c3f-40cd-401e-b418-a37d3b2dc38a)
+## Section 2: Creating Issues Using Templates
 
-You can click on the timeline to add projected or actual timeline data to epics.
-![image](https://github.com/user-attachments/assets/66ef249f-c528-4e19-853d-a43111aac300)
+# Creating a New Issue in GitHub
 
-You can configure stories to also have timelines and dependencies. Doing so will allow you to plan out an entire development cycle and ensure that all dependencies are resolved. 
-![image](https://github.com/user-attachments/assets/169ce752-9e6d-475a-92d7-ff0ac1f1ed1c)
+Follow these steps to create a new issue and prepare it for Agile tracking:
+
+## Step 1: Create a New Issue
+1. **Go to the Issues Tab**: Navigate to the "Issues" section in the GitHub repository.
+![image](https://github.com/user-attachments/assets/0d5d7e87-daf5-4492-af21-4464f5d34810)
+
+2. **Click on "New Issue"**: Select “New Issue” to start creating a new item.
+![image](https://github.com/user-attachments/assets/449da4b4-13e4-40b8-9dc2-c63207e26760)
+
+## Step 2: Fill Out Issue Details
+1. **Title**: Give the issue a clear, descriptive title.
+2. **Description**: Add a detailed description, using the appropriate issue template (see Sections 4 and 5 of this page):
+   - For features, use the **User Story** template.
+   - For bugs, use the **Bug Report** template.
+
+## Step 3: Set Initial Fields
+1. **Milestones**: In the “Milestone” dropdown, select **Backlog** to categorize the issue as a task that hasn’t yet been assigned to a sprint.
+![image](https://github.com/user-attachments/assets/24f460cf-3ef2-4738-a762-fc8411e695b3)
+
+2. **Assignee**: Leave the issue assigned to **No one** until it's ready to be moved to a sprint.
+![image](https://github.com/user-attachments/assets/e347d0e9-1291-4e9a-af14-c14c40ab394b)
+
+3. **Feature Tag**: On the right sidebar, select the appropriate feature tag (e.g., `Feature: Database`, `Feature: Game Page`) that corresponds with this story’s functionality.
+![image](https://github.com/user-attachments/assets/7033417d-68ef-4090-85bd-9751b676e669)
+
+4. **State**: Set the state to **To Do** by adding the `State: To Do` tag.
+![image](https://github.com/user-attachments/assets/c55b98f0-76b7-482e-bf76-e93102ff5391)
+
+5. **Story Points**: Set the **Story Points** tag to **SP: UNSIZED** until the issue is moved to a sprint.
+![image](https://github.com/user-attachments/assets/5d16addf-2818-4305-9ee0-d101f093fe41)
+
+6. Priority: Set the priority to **Priority: Normal** for most stories. 
+![image](https://github.com/user-attachments/assets/ce9482ad-0977-4db3-8846-6115f3a819bb)
+
+7.) Preview the issue to ensure that the markdown is formatted correctly.
+![image](https://github.com/user-attachments/assets/0a5f5158-91ad-4f5e-8d2d-e82caa5ebd58)
+
+6. **Create**: Once all the fields are set, click **Submit New Issue**.
+![image](https://github.com/user-attachments/assets/32e53547-1907-4c27-8849-a2abfef00b18)
+
+# Section 3: Moving an Issue into a Sprint
+
+When an issue is ready to be included in an upcoming sprint, follow these steps:
+
+1. **Assign a Team Member**: Open the issue and select an **Assignee** from your team, assigning it to a specific team member responsible for the task.
+2. **Set Story Points**: Determine the story points for this issue, then add the appropriate **Story Points** tag (e.g., `SP: 1`, `SP: 2`).
+3. **Update Milestone**: Change the **Milestone** field from "Backlog" to the **current sprint milestone**.
+4. **Update State if Needed**: Confirm the issue is still marked as `State: To Do` or update to `State: In Progress` if work has started.
 
 
+### Section 4: User Stories Template
+When creating a new user story, use the following template for consistency:
 
-These tools may be helpful:
-https://www.atlassian.com/agile/tutorials
-https://www.youtube.com/playlist?list=PLaD4FvsFdarSMw1gauTdC3q1PUsv3AZg6
+```markdown
+### User Story (for Feature Requests)
+**As a** [role]  
+**I want** [feature or function]  
+**So that** [benefit or value]  
 
+*Example:*  
+_As a user, I want to be able to filter search results by date, so that I can quickly find the latest content._
+```
 
+1. **Tag the Issue**: Apply the relevant `Feature` tag (e.g., `Feature: Database` or `Feature: Game Page`).
+2. **Assign Story Points**: Add the appropriate `SP: [value]` tag (e.g., `SP: 3`) to estimate effort.
 
+### Section 5: Bug Reports Template
+For bug-related issues, follow this structured template:
+
+```markdown
+<!-- https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository -->
+---
+### Summary
+<!-- Briefly describe the issue or feature request. -->
+
+---
+
+### Steps to Reproduce (for Bug Reports)
+1. **Step One:** 
+2. **Step Two:** 
+3. **Step Three:** 
+
+**Expected Behavior:**
+<!-- What should happen? -->
+
+**Actual Behavior:**
+<!-- What actually happens? -->
+
+### Screenshots/Logs
+<!-- If applicable, add screenshots, error logs, or other information to help illustrate the problem. -->
+
+### Additional Context
+<!-- Add any other context about the issue here (e.g., operating system, browser version, dependency versions). -->
+
+---
+
+### Issue Type
+- [ ] 🐛 Bug Report
+- [ ] 🚀 Feature Request
+- [ ] 📝 Documentation Improvement
+- [ ] 💬 General Feedback/Other
+
+### Checklist
+- [ ] I have checked for similar issues.
+- [ ] I have provided steps to reproduce (for bugs).
+- [ ] I have attached relevant screenshots/logs (if applicable).
+- [ ] I have marked my issue type correctly.
+```
+
+1. **Tag the Issue**: Use `type: bug` or any other relevant `type` tag.
+2. **Add Priority**: Add `Priority: High`, `Priority: Normal`, or `Priority: Low` based on urgency.
+
+## Section 6: Tracking Progress and Updating Issues
+- **Update State**: Change issue state tags (e.g., `State: In Progress`, `State: Complete`) as the team works through each sprint.
+- **Use Comments for Updates**: Add comments to issues for significant updates or link related issues in comments.
+
+## Section 7: Additional Tips
+- **Categorize Issues by Feature**: Use the feature tags you’ve created (e.g., `Feature: Landing Page`, `Feature: User Profile Page`) to group related user stories and bugs.
+- **Monitor Sprint Progress**: Regularly check the Milestone page to see which issues are completed and which remain open, adjusting priorities as needed.
+  
