@@ -11,3 +11,7 @@ We are also introducing 'Shards' as an in-game currency that players can purchas
 Next up, we need to nail down the technical requirements, get our database design sorted out, and start working on a prototype to see how our central API key setup works in practice.
 
 Our goal is to create a flexible experience for players by using GPT's capabilities to the fullest, making sure that each game session runs smoothly. By focusing on these points, we hope to create a unique MORPG gaming experience.
+
+![image](https://github.com/user-attachments/assets/7583727d-be08-4aa2-8549-1d391c86d316)
+![image](https://github.com/user-attachments/assets/d5e41a07-cb0f-473b-8807-0006eb2c2b68)
+
