@@ -92,6 +92,10 @@ When an issue is ready to be included in an upcoming sprint, follow these steps:
 
 5. **Update State if Needed**: Confirm the issue is still marked as `State: To Do` or update to `State: In Progress` if work has started.
 
+6. Make sure the story is added to the project:
+
+![image](https://github.com/user-attachments/assets/a6b70f5c-58ea-4996-a657-1bf67221d6f8)
+
 ___
 
 
