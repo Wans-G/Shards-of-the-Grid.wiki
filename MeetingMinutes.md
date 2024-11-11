@@ -75,3 +75,22 @@ Discussed meeting over Teams tonight hop on when you can
 - **User Stories:** Populate initial user stories in JIRA based on discussed features.
 
 ---
+# Standup 11/11 (30 min)
+### Agenda:
+
+1.) Decide what issues to work on for iteration 1.
+2.) Discuss Story Point Sizing of issues.
+
+### Minutes
+**Date:** November 11, 2024   
+**Attendees:** Bradley Johnson, Sheng Wang, Ziad Hasabrabu, Cody Allison, Yusuf Halim
+
+Discussed issue Story Point sizing
+Discussed issues to be worked on in iteration 1
+Delegated issues to team members
+
+- **Action Items:**
+  - We will try to crank out the user stories' landing page and login page features.
+  - We will work on the deliverables stated in the project instructions pdf
+
+---
