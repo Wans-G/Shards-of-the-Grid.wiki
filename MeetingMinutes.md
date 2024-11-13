@@ -94,3 +94,22 @@ Delegated issues to team members
   - We will work on the deliverables stated in the project instructions pdf
 
 ---
+# Standup 11/13 (30 min)
+### Agenda:
+
+1.) Dicusss what needs done by friday
+2.) Make sure we can pull  dev branch and run.
+
+### Minutes
+**Date:** November 13, 2024   
+**Attendees:** Bradley Johnson, Sheng Wang, Ziad Hasabrabu, Cody Allison, Yusuf Halim
+
+Discussed what needs done, team workloads for other classes
+Discussed what we will do for MVP: Login page
+Discussed github dev branch and merging
+Pulled dev branch on Bradley's machine and verified that it worked
+
+- **Action Items:**
+  - 
+
+---
