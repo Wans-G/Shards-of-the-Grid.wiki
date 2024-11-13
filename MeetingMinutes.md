@@ -109,8 +109,11 @@ Discussed what we will do for MVP: Login page
 Discussed github dev branch and merging
 Pulled dev branch on Bradley's machine and verified that it worked
 Discussed Pull request policy: At least 2 members must approve 
+Tested Pull Request to make sure it works
 
 - **Action Items:**
-  - 
+  - Each member should assign themselves some issues. 
+  - Make sure we all understand the git merge process
+  - Pull the main branch and make sure we can run the baseline
 
 ---
