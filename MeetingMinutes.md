@@ -108,6 +108,7 @@ Discussed what needs done, team workloads for other classes
 Discussed what we will do for MVP: Login page
 Discussed github dev branch and merging
 Pulled dev branch on Bradley's machine and verified that it worked
+Discussed Pull request policy: At least 2 members must approve 
 
 - **Action Items:**
   - 
