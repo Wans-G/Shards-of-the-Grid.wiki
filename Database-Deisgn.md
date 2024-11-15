@@ -93,3 +93,107 @@
 | spatial_index   | spatial    | R-tree index for efficient spatial querying      |
 | created_at      | datetime   | Record creation timestamp                        |
 | updated_at      | datetime   | Record update timestamp                          |
+
+
+Diagram generated based off of above table structure created using GPT o1-preview:
+https://chatgpt.com/share/6736db95-d628-800d-94f4-4389f5f8d897
+
+```mermaid
+erDiagram
+    USERS {
+        integer id PK
+        string name
+        string password_digest
+        string email
+        datetime created_at
+        datetime updated_at
+        string session_token
+        string reset_digest
+        datetime reset_sent_at
+        integer shard_balance
+        string profile_image
+    }
+
+    CREDIT_CARDS {
+        integer id PK
+        integer user_id FK
+        string card_number_digest
+        date expiration_date
+        string cardholder_name
+        text billing_address
+        datetime created_at
+        datetime updated_at
+    }
+
+    PURCHASES {
+        integer id PK
+        integer user_id FK
+        decimal price
+        datetime created_at
+        string payment_method
+    }
+
+    STORE {
+        integer id PK
+        string name
+        text description
+        decimal price
+        datetime created_at
+        datetime updated_at
+    }
+
+    USER_STORE_ITEMS {
+        integer id PK
+        integer user_id FK
+        integer store_item_id FK
+    }
+
+    GAMES {
+        integer id PK
+        string name
+        text context
+        integer current_turn FK
+        integer player_1_id FK
+        integer player_2_id FK
+        integer player_3_id FK
+        integer player_4_id FK
+        datetime created_at
+        datetime updated_at
+    }
+
+    GAME_USERS {
+        integer id PK
+        integer game_id FK
+        integer user_id FK
+        integer health
+        text equipment
+        integer current_tile FK
+    }
+
+    TILES {
+        integer id PK
+        integer game_id FK
+        integer x_coordinate
+        integer y_coordinate
+        string tile_type
+        string image_reference
+        spatial spatial_index
+        datetime created_at
+        datetime updated_at
+    }
+
+    %% Relationships
+    USERS ||--o{ CREDIT_CARDS : "has"
+    USERS ||--o{ PURCHASES : "makes"
+    USERS ||--o{ USER_STORE_ITEMS : "owns"
+    USER_STORE_ITEMS }o--|| STORE : "contains"
+    USERS ||--o{ GAME_USERS : "participates in"
+    GAMES ||--o{ GAME_USERS : "has"
+    GAME_USERS }o--|| TILES : "is located on"
+    GAMES ||--o{ TILES : "has"
+    GAMES }o--|| USERS : "current_turn"
+    GAMES }o--|| USERS : "player_1"
+    GAMES }o--|| USERS : "player_2"
+    GAMES }o--|| USERS : "player_3"
+    GAMES }o--|| USERS : "player_4"
+```
