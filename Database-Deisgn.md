@@ -1,5 +1,5 @@
 # Database Schema for Shards of the Grid
-#### Preliminary Schema as of 14 Nov 2024
+#### Preliminary Schema as of 15 Nov 2024
 ## Diagram
 
 ```mermaid
