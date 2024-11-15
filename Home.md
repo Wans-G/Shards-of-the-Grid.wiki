@@ -8,11 +8,11 @@ Welcome to the wiki for **Shards of the Grid**, a project being developed as par
 
 All essential pages are accessible through the sidebar, allowing for easy navigation. You can find information on project structure, technical details, and documentation. The sidebar links will direct you to:
 
-- **Project Summary**: A paragraph showcasing the project's goals.
-- **Meeting Minutes**: Keep up with the latest discussions and decisions made by the team.
-- **Scrum Master Guide**: Information on how to implement agile practices using GitHub, along with miscellaneous notes from Scrum Masters for better knowledge transfer.
-- **GitHub Policies**: Details on how the team is expected to use branching and other Git workflows.
-- **Jira Notes**: Documentation on how to use Jira, in case we decide to switch back to using it.
+- [**Project Summary**](ProjectSummary): A paragraph showcasing the project's goals.
+- [**Meeting Minutes**](MeetingMinutes): Keep up with the latest discussions and decisions made by the team.
+- [**Scrum Master Guide**](Scrum-Master-Guide): Information on how to implement agile practices using GitHub, along with miscellaneous notes from Scrum Masters for better knowledge transfer.
+- [**GitHub Policies**](GitHub-Policies): Details on how the team is expected to use branching and other Git workflows.
+- [**Jira Notes**](Jira-Notes): Documentation on how to use Jira, in case we decide to switch back to using it.
 
 ## Project Goals
 
