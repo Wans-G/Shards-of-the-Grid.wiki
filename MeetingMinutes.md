@@ -117,3 +117,19 @@ Tested Pull Request to make sure it works
   - Pull the main branch and make sure we can run the baseline
 
 ---
+# Standup 11/15 (30 min)
+### Agenda:
+
+1.) Discuss what needs done today
+
+### Minutes
+**Date:** November 15, 2024   
+**Attendees:** Bradley Johnson, Sheng Wang, Ziad Hasabrabu, Cody Allison, Yusuf Halim
+
+Found out that Jerry has been cooking. Merged his changes and Bradley and Ziad's changes into Devel.
+Helped Cody get his environment running
+
+- **Action Items:**
+  - Get the deliverables done by tonight at midnight.
+
+---
