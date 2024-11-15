@@ -14,6 +14,7 @@ erDiagram
         string session_token
         string reset_digest
         datetime reset_sent_at
+        string uid
         integer shard_balance
         string profile_image
     }
@@ -118,6 +119,7 @@ https://chatgpt.com/share/6736db95-d628-800d-94f4-4389f5f8d897
 | session_token    | string     | Session token for user login                     |
 | reset_digest     | string     | Hashed reset token for password reset            |
 | reset_sent_at    | datetime   | Timestamp when the reset token was created       |
+| uid              | string     | Unique identifier for third-party login.         |
 | shard_balance    | integer    | User's current shard balance                     |
 | profile_image    | string     | Reference to user's profile image                |
 
