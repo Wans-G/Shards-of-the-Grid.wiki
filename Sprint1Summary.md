@@ -1,44 +1,12 @@
-## Summary of Progress
-During **Sprint 1**, our team worked on delivering the features planned for this iteration. Here is a breakdown of the progress:
+## Sprint 1 Summary
 
-### Features Completed:
-- **Session Timeout**: Implemented and tested successfully.
-- **Login Page**: Fully functional and integrated.
-- **Forgot Password**: Implemented with basic functionality.
-- **Create Account**: Working as expected.
+For Sprint 1, our team focused on implementing foundational features for our multiplayer online role-playing game (RPG) project. The goal was to set up the essential user management functionality to provide a smooth onboarding and secure account management experience for players. We successfully completed key features, including the **Session Timeout**, **Login Page**, **Forgot Password**, and **Create Account** modules, ensuring players can access their accounts securely and with ease.
 
-### Features Not Completed:
-- **Settings Page Button**
-- **Account Drop-Down**
-- **Password Management Method Entry**
-- **Button to Game Store**
-- **View Shard Balance**
-- **Change Password from Profile**
-- **Update Email Address**
-- **Edit Profile Image**
-- **Spending Limit**
-- **Purchase Notifications**
-- **Refund**
-- **Discounts and Offers**
-- **Purchase History**
-- **Purchase Confirmation**
-- **Detailed Description of Items**
-- **List of Items**
+However, several planned features—such as the **Settings Page Button**, **Account Drop-Down**, and **Password Management Method Entry**—were not completed. Additional gameplay-related features like **View Shard Balance**, **Change Password from Profile**, **Edit Profile Image**, **Purchase Notifications**, and others were also left unfinished due to time constraints.
 
-## Issues Encountered
-We faced several challenges that impacted our ability to deliver all the planned features:
-1. **Delayed Start**: The extended deadline for Sprint 0 pushed back the start of Sprint 1, leaving us with less time for development.
-2. **Time Constraints**: The 4-day timeframe for this sprint was insufficient, especially with overlapping responsibilities in other classes.
-3. **Exams and Assignments**: Half the team members had exams, and most of us struggled with Homework 6, further limiting the time available for this sprint.
+The sprint was impacted by a delayed start, caused by the extended deadline for Sprint 0. Combined with a limited 4-day timeframe, exams for some team members, and overlapping assignments, we struggled to allocate sufficient development hours. Despite these setbacks, the progress made in Sprint 1 lays a solid foundation for subsequent iterations.
 
-## Mitigation Plan
-To address these challenges and ensure better outcomes in future iterations, we propose the following actions:
-- **Start Early**: Begin each sprint as soon as the previous one concludes to maximize available time.
-- **Improved Communication**: Ensure clear and frequent communication about when team members will start and deliver on assigned issues.
-- **Better Time Management**: Allocate time more effectively around external responsibilities, such as exams and assignments.
-- **Task Prioritization**: Focus on critical features first to ensure essential functionality is delivered even if time runs short.
+Moving forward, we aim to mitigate these challenges by starting sprints earlier, prioritizing critical features, and improving team communication to better align on expectations and timelines. With these adjustments, we are confident in delivering a more comprehensive feature set in future sprints.
 
-By implementing these strategies, we aim to improve our productivity and deliver a higher percentage of planned features in future sprints.
-
-## UI/Storyboard Sketch
+#### UI/Storyboard Sketch
 ![image](https://github.com/user-attachments/assets/3bab8693-b104-4ade-bf90-4e1f22cdfe72)
