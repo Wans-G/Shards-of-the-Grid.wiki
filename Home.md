@@ -14,6 +14,7 @@ All essential pages are accessible through the sidebar, allowing for easy naviga
 - [**Scrum Master Guide**](Scrum-Master-Guide): Information on how to implement agile practices using GitHub, along with miscellaneous notes from Scrum Masters for better knowledge transfer.
 - [**GitHub Policies**](GitHub-Policies): Details on how the team is expected to use branching and other Git workflows.
 - [**Jira Notes**](Jira-Notes): Documentation on how to use Jira, in case we decide to switch back to using it.
+- [**Sprint 1 Summary**](Sprint1Summary): A paragraph showcasing the project's goals.
 
 ## Project Goals
 
