@@ -4,7 +4,7 @@ For Sprint 1, our team focused on implementing foundational features for our mul
 
 However, several planned features—such as the **Settings Page Button**, **Account Drop-Down**, and **Password Management Method Entry**—were not completed. Additional gameplay-related features like **View Shard Balance**, **Change Password from Profile**, **Edit Profile Image**, **Purchase Notifications**, and others were also left unfinished due to time constraints.
 
-The sprint was impacted by a delayed start, caused by the extended deadline for Sprint 0. Combined with a limited 4-day timeframe, exams for some team members, and overlapping assignments, we struggled to allocate sufficient development hours. Despite these setbacks, the progress made in Sprint 1 lays a solid foundation for subsequent iterations.
+The sprint was impacted by a delayed start, caused by the extended deadline for Sprint 0. Combined with a limited 4-day timeframe, exams for some team members, and overlapping assignments like homework 6, we struggled to allocate sufficient development hours. Despite these setbacks, the progress made in Sprint 1 lays a solid foundation for subsequent iterations.
 
 Moving forward, we aim to mitigate these challenges by starting sprints earlier, prioritizing critical features, and improving team communication to better align on expectations and timelines. With these adjustments, we are confident in delivering a more comprehensive feature set in future sprints.
 
