@@ -133,3 +133,19 @@ Helped Cody get his environment running
   - Get the deliverables done by tonight at midnight.
 
 ---
+# Standup 11/18 (15 min)
+### Agenda:
+
+1.) Discuss what needs to be done for iteration 2.
+
+### Minutes
+**Date:** November 18, 2024   
+**Attendees:** Bradley Johnson, Sheng Wang, Ziad Hasabrabu, Cody Allison, Yusuf Halim
+
+We are going to assign iteration 2 tasks and see what plan tweaks we should make for this iteration.
+
+- **Action Items:**
+  - Reassign incomplete stories from iteration 1 to iteration 2
+  - See which new stories we can complete for the following iteration.
+
+---
