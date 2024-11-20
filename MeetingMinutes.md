@@ -149,3 +149,33 @@ We are going to assign iteration 2 tasks and see what plan tweaks we should make
   - See which new stories we can complete for the following iteration.
 
 ---
+# Standup 11/20 (15 min)
+### Agenda:
+
+1.) Discuss results from Iteration 1
+2.) Discuss questions before customer meeting today
+
+### Minutes
+**Date:** November 20, 2024   
+**Attendees:** Bradley Johnson, Sheng Wang, Ziad Hasabrabu, Cody Allison, Yusuf Halim
+
+- Discussed Results from Iteration 1:
+Reviewed the progress of Iteration 1.
+
+Identified which stories were completed successfully.
+
+Highlighted incomplete stories and discussed blockers or challenges that caused delays.
+
+- Discussed Questions Before Customer Meeting:
+
+Clarified points for discussion with the customer, including feature priorities and timeline adjustments.
+
+Planned to confirm the scope of new stories for Iteration 2 based on customer feedback.
+
+
+
+- **Action Items:**
+  - Reassign incomplete stories from iteration 1 to iteration 2
+  - See which new stories we can complete for the following iteration.
+
+---
