@@ -175,7 +175,6 @@ Planned to confirm the scope of new stories for Iteration 2 based on customer fe
 
 
 - **Action Items:**
-  - Reassign incomplete stories from iteration 1 to iteration 2
-  - See which new stories we can complete for the following iteration.
+  - Work on your storeis
 
 ---
