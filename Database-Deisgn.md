@@ -135,6 +135,10 @@ https://chatgpt.com/share/6736db95-d628-800d-94f4-4389f5f8d897
 | created_at          | datetime   | Record creation timestamp                        |
 | updated_at          | datetime   | Record update timestamp                          |
 
+### Note: 
+The credit cards table is intentionally kept separate from the users table to enhance security. This separation ensures that, in the event of an injection attack on the credit cards table, attackers may gain access to user IDs but won't immediately have access to sensitive information like email addresses. Conversely, if the users table is compromised, attackers won't automatically obtain credit card details. While this approach doesn't provide complete protection, it adds a layer of compartmentalization that can make data breaches more difficult and limit the impact of a potential compromise.
+
+ 
 ### Purchases Table (for tax and analytics purposes)
 | Column Name     | Data Type  | Description                                      |
 |-----------------|------------|--------------------------------------------------|
