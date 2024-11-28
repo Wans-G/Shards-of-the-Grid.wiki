@@ -15,6 +15,7 @@ All essential pages are accessible through the sidebar, allowing for easy naviga
 - [**GitHub Policies**](GitHub-Policies): Details on how the team is expected to use branching and other Git workflows.
 - [**Jira Notes**](Jira-Notes): Documentation on how to use Jira, in case we decide to switch back to using it.
 - [**Sprint 1 Summary**](Sprint1Summary): A paragraph showcasing what was completed/uncompleted for sprint 1 issues.
+- [**Sprint 2 Summary**](Sprint2Summary): A paragraph showcasing what was completed/uncompleted for sprint 2 issues.
 - [**Creating_Value**](Creating_Value): A page dedicated to outlining the elements that create value for your company, highlighting which of these have been implemented, which are planned for the future, and the rationale behind each decision.
 - [**Github Help FAQ**](Github Help FAQ): A page with helpful git and JetBrains git facts
 
