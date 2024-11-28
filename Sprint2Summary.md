@@ -1,6 +1,6 @@
 ## Iteration Summary (So Far)
 
-This iteration focused on refining user experience, adding critical features, and improving application navigation. Since we laid the groundwork for the database schema back in sprint 1 (see the database wiki page) it has been relatively easy for people to work on new models and migrations and know whats going on. We've already done the hard work of seeing how things interplay. Of course we still have to make changes to some parts of the database when our assumptions change. Here's what we've completed so far:
+This iteration focused on refining user experience, adding critical features, and improving application navigation. Since we laid the groundwork for the database schema back in sprint 1 (see [**Database Design**](Database-Deisgn)) it has been relatively easy for people to work on new models and migrations and know whats going on. We've already done the hard work of seeing how things interplay. Of course we still have to make changes to some parts of the database when our assumptions change. Here's what we've completed so far:
 
 ---
 
