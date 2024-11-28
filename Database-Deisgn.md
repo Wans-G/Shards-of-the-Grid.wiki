@@ -1,5 +1,5 @@
 # Database Schema for Shards of the Grid
-#### Preliminary Schema as of 15 Nov 2024
+#### Updated Schema as of 28 Nov 2024
 ## Diagram
 
 ```mermaid
@@ -17,6 +17,15 @@ erDiagram
         string uid
         integer shard_balance
         string profile_image
+    }
+
+    FRIENDSHIPS {
+        integer id PK
+        integer user_id FK
+        integer friend_id FK
+        string status
+        datetime created_at
+        datetime updated_at
     }
 
     CREDIT_CARDS {
@@ -58,6 +67,10 @@ erDiagram
         string name
         text context
         integer current_turn FK
+        integer current_turn_user_id FK
+        integer owner_id FK
+        string join_code
+        string map_size
         integer player_1_id FK
         integer player_2_id FK
         integer player_3_id FK
@@ -73,6 +86,9 @@ erDiagram
         integer health
         text equipment
         integer current_tile FK
+        integer current_tile_id FK
+        datetime created_at
+        datetime updated_at
     }
 
     TILES {
@@ -88,15 +104,19 @@ erDiagram
     }
 
     %% Relationships
+    USERS ||--o{ FRIENDSHIPS : "has"
+    FRIENDSHIPS }o--|| USERS : "with"
     USERS ||--o{ CREDIT_CARDS : "has"
     USERS ||--o{ PURCHASES : "makes"
     USERS ||--o{ USER_STORE_ITEMS : "owns"
     USER_STORE_ITEMS }o--|| STORE : "contains"
-    USERS ||--o{ GAME_USERS : "participates in"
+    USERS ||--o{ GAME_USERS : "is a member of"
     GAMES ||--o{ GAME_USERS : "has"
     GAME_USERS }o--|| TILES : "is located on"
     GAMES ||--o{ TILES : "has"
     GAMES }o--|| USERS : "current_turn"
+    GAMES }o--|| USERS : "current_turn_user"
+    GAMES }o--|| USERS : "owner"
     GAMES }o--|| USERS : "player_1"
     GAMES }o--|| USERS : "player_2"
     GAMES }o--|| USERS : "player_3"
@@ -106,7 +126,12 @@ Diagram generated using GPT o1-preview based off of table structure shown below.
 
 https://chatgpt.com/share/6736db95-d628-800d-94f4-4389f5f8d897
 
+Updated again with:
+
+https://chatgpt.com/share/674816a3-1144-800d-b7e4-93c7e2ee255e
+
 ## Tables
+
 ### Users Table
 | Column Name      | Data Type  | Description                                      |
 |------------------|------------|--------------------------------------------------|
@@ -119,9 +144,24 @@ https://chatgpt.com/share/6736db95-d628-800d-94f4-4389f5f8d897
 | session_token    | string     | Session token for user login                     |
 | reset_digest     | string     | Hashed reset token for password reset            |
 | reset_sent_at    | datetime   | Timestamp when the reset token was created       |
-| uid              | string     | Unique identifier for third-party login.         |
+| uid              | string     | Unique identifier for third-party login          |
 | shard_balance    | integer    | User's current shard balance                     |
 | profile_image    | string     | Reference to user's profile image                |
+
+### Friendships Table
+| Column Name | Data Type | Description                                      |
+|-------------|-----------|--------------------------------------------------|
+| id          | integer   | Primary Key                                      |
+| user_id     | integer   | Foreign Key to users (indexed, not null)         |
+| friend_id   | integer   | Foreign Key to users (indexed, not null)         |
+| status      | string    | Friendship status (default 'pending', not null)  |
+| created_at  | datetime  | Record creation timestamp                        |
+| updated_at  | datetime  | Record update timestamp                          |
+
+- **Indexes**: Unique index on `(user_id, friend_id)`
+- **Foreign Keys**: 
+  - `user_id` references `users(id)`
+  - `friend_id` references `users(id)`
 
 ### Credit Cards Table
 | Column Name         | Data Type  | Description                                      |
@@ -135,10 +175,8 @@ https://chatgpt.com/share/6736db95-d628-800d-94f4-4389f5f8d897
 | created_at          | datetime   | Record creation timestamp                        |
 | updated_at          | datetime   | Record update timestamp                          |
 
-### Note: 
-The credit cards table is intentionally kept separate from the users table to enhance security. This separation ensures that, in the event of an injection attack on the credit cards table, attackers may gain access to user IDs but won't immediately have access to sensitive information like email addresses. Conversely, if the users table is compromised, attackers won't automatically obtain credit card details. While this approach doesn't provide complete protection, it adds a layer of compartmentalization that can make data breaches more difficult and limit the impact of a potential compromise.
+**Note**: The separation of credit card information enhances security by compartmentalizing sensitive data.
 
- 
 ### Purchases Table (for tax and analytics purposes)
 | Column Name     | Data Type  | Description                                      |
 |-----------------|------------|--------------------------------------------------|
@@ -146,8 +184,7 @@ The credit cards table is intentionally kept separate from the users table to en
 | user_id         | integer    | Foreign Key to users (indexed)                   |
 | price           | decimal    | Purchase price at time of transaction            |
 | created_at      | datetime   | Timestamp for when the purchase was made         |
-| payment_method  | string     | Payment method used (e.g., credit_card, paypal)  |
-
+| payment_method  | string     | Payment method used (e.g., credit_card, PayPal)  |
 
 ### Store Table
 | Column Name    | Data Type  | Description                                      |
@@ -166,31 +203,56 @@ The credit cards table is intentionally kept separate from the users table to en
 | user_id         | integer    | Foreign Key to users (indexed)                   |
 | store_item_id   | integer    | Foreign Key to store                             |
 
-
 ### Games Table
-| Column Name    | Data Type  | Description                                      |
-|----------------|------------|--------------------------------------------------|
-| id             | integer    | Primary Key                                      |
-| name           | string     | Name of the game                                 |
-| context        | text       | Context information to feed back into GPT        |
-| current_turn   | integer    | Foreign Key to users (whose turn it is) (indexed)|
-| player_1_id    | integer    | Foreign Key to users (player 1 in the game (owner)) (indexed) |
-| player_2_id    | integer    | Foreign Key to users (player 2 in the game) (indexed) |
-| player_3_id    | integer    | Foreign Key to users (player 3 in the game) (indexed) |
-| player_4_id    | integer    | Foreign Key to users (player 4 in the game) (indexed) |
-| created_at     | datetime   | Record creation timestamp                        |
-| updated_at     | datetime   | Record update timestamp                          |
+| Column Name           | Data Type  | Description                                      |
+|-----------------------|------------|--------------------------------------------------|
+| id                    | integer    | Primary Key                                      |
+| name                  | string     | Name of the game                                 |
+| context               | text       | Context information to feed back into GPT        |
+| current_turn          | integer    | Foreign Key to users (whose turn it is) (indexed)|
+| current_turn_user_id  | integer    | Foreign Key to users (current turn user) (indexed)|
+| owner_id              | integer    | Foreign Key to users (owner of the game) (indexed)|
+| join_code             | string     | Unique code for joining the game                 |
+| map_size              | string     | Size of the game map (default '6x6', not null)   |
+| player_1_id           | integer    | Foreign Key to users (player 1 in the game (owner)) (indexed) |
+| player_2_id           | integer    | Foreign Key to users (player 2 in the game) (indexed) |
+| player_3_id           | integer    | Foreign Key to users (player 3 in the game) (indexed) |
+| player_4_id           | integer    | Foreign Key to users (player 4 in the game) (indexed) |
+| created_at            | datetime   | Record creation timestamp                        |
+| updated_at            | datetime   | Record update timestamp                          |
+
+- **Indexes**:
+  - Index on `current_turn_user_id`
+  - Index on `owner_id`
+  - Unique index on `join_code`
+- **Foreign Keys**: 
+  - `current_turn_user_id` references `users(id)`
+  - `owner_id` references `users(id)`
+
+**Note**: The `current_turn_user_id`, `owner_id`, `join_code`, and `map_size` fields have been added to match the actual schema.
 
 ### GameUsers Table (Join Table for Users in a Game)
-| Column Name    | Data Type  | Description                                      |
-|----------------|------------|--------------------------------------------------|
-| id             | integer    | Primary Key                                      |
-| game_id        | integer    | Foreign Key to games (indexed)                   |
-| user_id        | integer    | Foreign Key to users (indexed)                   |
-| health         | integer    | User's health in the game                        |
-| equipment      | text       | User's weapons, armor, and other stats in the game|
-| current_tile   | integer    | Reference to the user's current tile in the game |
+| Column Name      | Data Type  | Description                                      |
+|------------------|------------|--------------------------------------------------|
+| id               | integer    | Primary Key                                      |
+| game_id          | integer    | Foreign Key to games (indexed)                   |
+| user_id          | integer    | Foreign Key to users (indexed)                   |
+| health           | integer    | User's health in the game                        |
+| equipment        | text       | User's weapons, armor, and other stats in the game|
+| current_tile     | integer    | Reference to the user's current tile in the game |
+| current_tile_id  | integer    | Foreign Key to tiles (current tile)              |
+| created_at       | datetime   | Record creation timestamp                        |
+| updated_at       | datetime   | Record update timestamp                          |
 
+- **Indexes**:
+  - Unique index on `(game_id, user_id)`
+  - Index on `current_tile_id`
+- **Foreign Keys**: 
+  - `game_id` references `games(id)`
+  - `user_id` references `users(id)`
+  - `current_tile_id` references `tiles(id)`
+
+**Note**: The `current_tile_id` field has been added to match the actual schema.
 
 ### Tiles Table
 | Column Name     | Data Type  | Description                                      |
@@ -204,3 +266,16 @@ The credit cards table is intentionally kept separate from the users table to en
 | spatial_index   | spatial    | R-tree index for efficient spatial querying      |
 | created_at      | datetime   | Record creation timestamp                        |
 | updated_at      | datetime   | Record update timestamp                          |
+
+- **Indexes**:
+  - Unique index on `(game_id, x_coordinate, y_coordinate)`
+
+---
+
+**Summary of Updates:**
+
+- **Added `Friendships` Table**: Includes `user_id`, `friend_id`, and `status`.
+- **Updated `Games` Table**: Added fields `current_turn_user_id`, `owner_id`, `join_code`, and `map_size` to match the actual schema.
+- **Updated `GameUsers` Table**: Added `current_tile_id` field for referencing the user's current tile.
+
+**Note**: Existing fields and tables in the wiki have been retained, as they may represent planned features not yet implemented.
