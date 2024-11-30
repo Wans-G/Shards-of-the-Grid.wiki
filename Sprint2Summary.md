@@ -40,7 +40,15 @@ Here's what we've completed so far:
 
 ### **Features Not Yet Completed**
 
-**Store Page - Purchase Confirmation** - #65  
+- Store Page - Currency exchange - #71
+- Store Page - Spending Limit - #70
+- Store Page - Purchase Notifications - #69
+- Store Page - Refund - #68
+- Store Page - Discounts and Offers - #67  
+- Store Page - Purchase History - #66
+- Store Page - Detailed Descriptions of Items - #64
+- Profile Page - Payment Method Entry - #25  
+- Landing Page - Add a "Leave Game" Button for Joined Games - #8 
 
 ---
 
