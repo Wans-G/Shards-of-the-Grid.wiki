@@ -42,6 +42,29 @@ Here's what we've completed so far:
 
 **Store Page - Purchase Confirmation** - #65  
 
+---
+
+### **What Went Well**
+
+This sprint demonstrated significant improvements in team coordination and collaboration compared to the previous sprint, even with the challenges posed by Thanksgiving break. Here’s what went well:
+
+- **Constant Communication**: Despite the holiday break, the team maintained near-constant communication, ensuring that no one felt stuck for too long. This strong communication culture allowed for efficient problem-solving and knowledge sharing.
+
+- **Peer Programming Sessions**: The team conducted multiple 12-hour-long peer programming sessions using Teams video conferencing and screen-sharing features. These sessions facilitated real-time collaboration, enabling team members to help each other debug and refine their code. 
+
+- **Cross-Branch Collaboration**: With close communication, team members were able to work on each other's branches when necessary. This level of trust and coordination helped resolve blockers and expedited progress.
+
+- **Process Improvements**: 
+  - Adoption of a **pull request template** streamlined the documentation of changes and improved clarity in code reviews.
+  - Enforcing **peer reviews** for merging into `devel` and `main` branches ensured higher code quality. Exceptions were made only for time-sensitive circumstances, and even in those cases, decisions were discussed with at least one other team member to maintain alignment.
+  - Rule flexibility was used strategically to minimize the time bugs persisted in `main` or `devel`.
+
+- **Proactive Heroku Deployment**:
+  - Setting up the `i2dev` server early on Heroku allowed the team to identify and resolve critical deployment issues before the sprint's end. This approach minimized last-minute deployment stress.
+  - Addressing early challenges with **Google Authentication** and **AWS S3 storage** integration ensured these components functioned smoothly by the sprint's end. Additionally, tackling email-related issues on Heroku early in the sprint prevented future delays.
+  - While this early deployment came with personal costs, the team agreed it was worth it to maintain project momentum and avoid rushed fixes later.
+
+Overall, the team made substantial strides in project management, technical execution, and collaboration, setting a solid foundation for future sprints.
 
 ---
 
