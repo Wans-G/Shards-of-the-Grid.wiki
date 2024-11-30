@@ -108,7 +108,7 @@ As seen above, some stories were not completed regarding the store page. Some th
 ### **Screenshots**
 
 #### Updated Landing Page  
-![image](https://github.com/user-attachments/assets/8f6ae968-4133-4205-9a53-a0300345969c)
+![image](https://github.com/user-attachments/assets/bc35acfc-e328-4e2e-aa60-7f6e8d8b873a)
 
 #### Store Page with Shard Packages  
 ![image](https://github.com/user-attachments/assets/b03ae86e-ae55-44c8-9a7c-1deed5188363)
@@ -127,3 +127,7 @@ As seen above, some stories were not completed regarding the store page. Some th
 
 #### Updated Log In Page
 ![image](https://github.com/user-attachments/assets/5ccaef92-fa50-49c2-a46f-7394d98e18ca)
+
+#### Adding Friends to Game (As Owner)
+![image](https://github.com/user-attachments/assets/4802a36c-a953-4859-950b-70deb6d39b86)
+
