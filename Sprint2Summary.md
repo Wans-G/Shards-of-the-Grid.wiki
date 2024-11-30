@@ -13,19 +13,25 @@ Here's what we've completed so far:
 ### **Completed Stories**
 - Game Page - Join a game - #78  
 - Game Page - Create a game - #77  
+- Game Page - Player Name - #27 
 - Store Page - Purchase confirmation - #65  
 - Profile Page - Button to Game Store - #24  
 - Profile Page - View Shard Balance - #23  
 - Profile Page - Forgot Password - #22  
+- Profile Page - Update Email Address - #21 
+- Profile Page - Edit Profile Image - #20
 - Landing Page - View Shard Balance - #19  
 - Landing Page - Button to Game Store - #18  
 - Landing Page - Scroll Through Game List - #17  
 - Landing Page - Join Games - #16  
+- Landing Page - Manage Friends - #15 
+- Landing Page - Add Friends to Game - #14
 - Landing Page - Create New Game with Shards - #13  
 - Landing Page - Logging Out - #11  
 - Landing Page - Settings Page Button - #10  
 - Landing Page - Friend Page Button - #9  
 - Landing Page - Account Dropdown - #7  
+- Login Page - 3rd Party Login - #72
 - Login Page - Create Account - #5  
 - Login Page - Login - #3  
 
