@@ -178,3 +178,17 @@ Planned to confirm the scope of new stories for Iteration 2 based on customer fe
   - Work on your storeis
 
 ---
+# Standup 11/22 (10 min)
+### Agenda:
+
+1.) Plan for break
+
+### Minutes
+**Date:** November 22, 2024   
+**Attendees:** Bradley Johnson, Sheng Wang, Ziad Hasabrabu, Cody Allison, Yusuf Halim
+
+- Discussed plans for break,
+- We will be meeting over teams throughout the week of break
+
+- **Action Items:**
+  - Work on your stories over break
