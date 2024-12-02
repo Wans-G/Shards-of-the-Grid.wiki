@@ -214,5 +214,6 @@ Went through backlog pulled in stories for sprint 3
 
 
 - **Action Items:**
-  - Work on your stories over break
+  - Work on stories (find some if u dont have any)
+ - Set up customer meeting
   - address Game Page - Legal Compliance #45
