@@ -178,7 +178,7 @@ Planned to confirm the scope of new stories for Iteration 2 based on customer fe
   - Work on your storeis
 
 ---
-# Standup 11/22 (10 min)
+# Standup 11/22 AND Backlog Grooming (113 min)
 ### Agenda:
 
 1.) Plan for break
