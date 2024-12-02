@@ -192,3 +192,27 @@ Planned to confirm the scope of new stories for Iteration 2 based on customer fe
 
 - **Action Items:**
   - Work on your stories over break
+
+---
+# Standup 12/02 (15min)
+### Agenda:
+
+1.) Discuss Iteration 2 Results
+2.) Discuss plan for iteration 3
+3.) Talk about stories for sprint 3
+
+
+### Minutes
+**Date:** December 2, 2024   
+**Attendees:** Bradley Johnson, Sheng Wang, Ziad Hasabrabu, Cody Allison, Yusuf Halim
+
+- Sprint 2 Retro
+![image](https://github.com/user-attachments/assets/d6a92659-b87f-4224-8c98-60fb03ba062f)
+
+
+Went through backlog pulled in stories for sprint 3
+
+
+- **Action Items:**
+  - Work on your stories over break
+  - address Game Page - Legal Compliance #45
