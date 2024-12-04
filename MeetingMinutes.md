@@ -217,3 +217,25 @@ Went through backlog pulled in stories for sprint 3
   - Work on stories (find some if u dont have any)
  - Set up customer meeting
   - address Game Page - Legal Compliance #45
+
+---
+# Standup 12/04 (10 min)
+### Agenda:
+
+1.) What are you working on?
+2.) What will  you work on?
+3.) Availability for Customer meeting
+
+
+### Minutes
+**Date:** December 4, 2024   
+**Attendees:** Bradley Johnson, Ziad Hasabrabu, Yusuf Halim
+
+-Yusuf is working on adding billing address
+- Bradley is workin on heroku i3dev. and setting up github actions. Will work on GPT
+- Ziad is working on the channel interface for live updates
+
+
+
+- **Action Items:**
+   - Work on your stories
