@@ -239,3 +239,56 @@ Went through backlog pulled in stories for sprint 3
 
 - **Action Items:**
    - Work on your stories
+
+---
+# Customer Meeting 12/05 (~<2 hour)
+### Agenda:
+
+1.) Here is what we got done in iteration 2
+2.) What features are important to the customer of what we have left
+3.) Lets mark stories that are reach goals and stories that don't apply (withdraw)
+
+
+### Minutes
+**Date:** December 5, 2024   
+**Attendees:** Bradley Johnson, Cody Allison, Yusuf Halim, Rafa
+
+- Showed Rafa the Iteration 2 progress
+- Rafa added some comments to some issues and closed some others, make sure to look at those.
+Focus on having the MVP ready for players to play the game and make sure that stories are relevant to this
+
+
+
+- **Action Items:**
+   - Improve comments on issues and make sure to have more communication with team members so that everyone knows what each person is working on and keep peoples branches up to date
+
+---
+# Standup 12/02 AND Backlog Grooming (45 min)
+### Agenda:
+
+1.) What are you working on?
+2.) Any Roadblocks?
+3.) what will you work on?
+
+
+### Minutes
+**Date:** December 2, 2024   
+**Attendees:** Bradley Johnson, Sheng Wang, Ziad Hasabrabu, Cody Allison, Yusuf Halim
+
+- Ziad: working on channel system for player to player chats
+- Bradley: working on channel system issues but has GPT responding via API
+- Jerry is waiting on pull requests to merge (he fixed the issues with his pr)
+- Cody is rebasing off of Jerry's store changes.
+
+GPT Flow Diagram:
+![image](https://github.com/user-attachments/assets/2c5f46cd-44bc-400e-bea6-95b8fa0e9605)
+
+
+- **Action Items:**
+  - Work on stories
+
+---
+
+
+
+
