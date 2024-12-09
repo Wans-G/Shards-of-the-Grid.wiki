@@ -295,6 +295,7 @@ GPT Flow Diagram:
 1.) What are you working on?
 2.) Any Roadblocks?
 3.) what will you work on?
+4.) Shoudl se use force_ssl?
 
 
 ### Minutes
