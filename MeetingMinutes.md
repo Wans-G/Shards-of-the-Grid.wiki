@@ -301,6 +301,18 @@ GPT Flow Diagram:
 **Date:** December 2, 2024   
 **Attendees:** Bradley Johnson, Sheng Wang, Ziad Hasabrabu, Cody Allison, Yusuf Halim
 
+
+Bradley needed help getting Ziad's changes to run
+
+- Ziad: working on channel system for player to player chats
+- Bradley: Will merge 56-game-page-answer-gpt-box into devel so we can move on to other changes (need to get tests working)
+- Jerry is fixing the issues with his newest pr
+- Cody is adding items to the store and adding store icons for those items. (lets make some money)
+
+- **Action Items:**
+  - Work on stories
+
+
 ---
 
 
