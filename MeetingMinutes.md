@@ -263,7 +263,7 @@ Focus on having the MVP ready for players to play the game and make sure that st
    - Improve comments on issues and make sure to have more communication with team members so that everyone knows what each person is working on and keep peoples branches up to date
 
 ---
-# Standup 12/02 AND Backlog Grooming (45 min)
+# Standup 12/02 (45 min)
 ### Agenda:
 
 1.) What are you working on?
@@ -289,7 +289,7 @@ GPT Flow Diagram:
 
 
 ---
-# Standup 12/09 AND Backlog Grooming (15 min)
+# Standup 12/09 (15 min)
 ### Agenda:
 
 1.) What are you working on?
