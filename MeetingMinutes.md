@@ -287,7 +287,23 @@ GPT Flow Diagram:
 - **Action Items:**
   - Work on stories
 
+
 ---
+# Standup 12/09 AND Backlog Grooming (15 min)
+### Agenda:
+
+1.) What are you working on?
+2.) Any Roadblocks?
+3.) what will you work on?
+
+
+### Minutes
+**Date:** December 2, 2024   
+**Attendees:** Bradley Johnson, Sheng Wang, Ziad Hasabrabu, Cody Allison, Yusuf Halim
+
+---
+
+
 
 
 
