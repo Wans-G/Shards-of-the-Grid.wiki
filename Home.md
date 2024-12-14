@@ -20,6 +20,7 @@ All essential pages are accessible through the sidebar, allowing for easy naviga
 - [**Sprint 2 Coverage**](Sprint2‐Coverage): Easy to digest markdown language for test coverage results from sprint 2 (full report included in code)
 - [**Creating_Value**](Creating_Value): A page dedicated to outlining the elements that create value for your company, highlighting which of these have been implemented, which are planned for the future, and the rationale behind each decision.
 - [**Github Help FAQ**](Github-Help-FAQ): A page with helpful git and JetBrains git facts
+- [**Creating Icons With GIMP**](creating-icons-with-gimp): Guide to creating good icons for the site
 
 ## Project Goals
 
