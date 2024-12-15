@@ -13,34 +13,39 @@
 
 ## 2. Game Mechanics and Grid Exploration
 - **Multiple game instances**:
-  - Allow the creation of separate worlds (e.g., current grid position, items, stats).
+  - Users can be a part of N games
 - **Clickable grid**:
-  - Minimum size: 6x6.
+  - Minimum size: 6x6 users can expand this at world creation.
   - Each grid square represents a unique location within the game world.
+  - Each square has a land type and hidden possible description for GPT
 - **Grid navigation**:
   - Users start at position `(0, 0)`.
   - Users can navigate the grid freely, discovering content and interacting with various features.
   - **Movement rules**:
     - Moving to adjacent squares is free.
-    - Moving to non-adjacent squares costs at least **0.25 Shards** (dynamic costs may apply).
+    - Moving to non-adjacent squares costs as many shards as it takes for them to buy a teleport from the store.
 - **Grid content generation**:
-  - Content for each grid position should be generated using an API call to an external service.
-  - Content (e.g., stories, images) must remain consistent for all users once revealed.
+  - Content for each grid position is generated using an API call to an external service.
+  - Content for each chat is generated for all users
 - **Shard earning**:
   - Incorporate mechanics to earn Shards through gameplay elements like:
-    - Quests.
-    - Challenges.
-    - Other events (creative flexibility encouraged).
+    - Quests/Challenges (the quests button shows achievement-type quests which can gain users shards.)
+    - Our Prompt Engineering system allows GPT to create and track its own long term story quests. When GPT feels that users make meaningful actions toward that goal it calls its functions in such a way that the users gain shards. A user gets 2 shards for completing a meaningful action in game. This could be from completing a hidden main quest, picking up a quest item, discovering a new location, defeating a boss, winning a tavern brawl. This keeps the game-play dynamic and exciting. 
+
 - **Shared experience**:
   - If multiple players interact with the same grid location, they must all have the same experience.
+  - Each user in a game can see the prompts of other users. All users who are currently online and part of a game take turns as to not clog up the API calls and keep game state consistent. 
+  - Each user in a game can see the image and text response from GPT.
+  - Each user can see the health of the other players in their party. 
 
 
 ## 3. Game Servers (Instances of a Game) and Multiplayer Functionality
 - **Game servers**:
-  - Allow users to create new instances of the game (referred to as "game servers").
-  - Each server may have unique settings, enabling varied gameplay experiences.
+  - Users can be an owner of a game (which costs shards to create)
+  - A game owner sets the genre, and GPT generates a setting, then we randomly assign tiles to the grid
 - **Server browser page**:
-  - Include a page to view and search available game servers.
+  - All users can see games they have joined or been added to by their friends
+  - All usrs can join games based on their join code
 
 
 ## 4. Currency System: "Shards"
@@ -55,15 +60,34 @@
 
 
 ## 5. Shop System
-- **Shop functionality**:
-  - Allow users to spend Shards on items that enhance gameplay.
-  - **Item effects**:
-    - Impact navigation or exploration.
-    - Provide strategic advantages (e.g., access to new grid areas or boosts for in-game actions).
+
+The shop system is based on the in-game currency "shards" which users can buy with real money. The items that users can buy in the shop are user specific but are shared across a user's game. GPT interprets what some items do dynamically while otehr items like the resurrection token, teleport, and health potion are more restricteed. 
+Here are the store iems and their descriptiosn
+| Item                        | Description                                                                                   | Cost (Shards) |
+|-----------------------------|-----------------------------------------------------------------------------------------------|---------------|
+| **Teleport**                | Instantly teleport to any location on the Grid (Map).                                         | 2             |
+| **Small Health Potion**     | Restores 50% HP.                                                                              | 1             |
+| **Resurrection Token**      | Brings players or other entities back to life.                                                | 3             |
+| **Trickster's Relic**       | An enchanted artifact that channels chaotic magic, transforming anything it touches.          | 8             |
+| **Emberscale**              | A sword with draconic lineage, shimmering with fiery embers.                                  | 5             |
+| **Bloodwood's Whisper**     | A beautiful mahogany bow offering unmatched accuracy and power.                               | 5             |
+| **Hearthsteel**             | A simple hilt blade, granting uncanny precision and endurance in battle.                      | 5             |
+| **Clanbreaker**             | A massive axe etched with powerful runes, famed for its brutal efficiency.                    | 5             |
+| **Grimoire of the Arcane**  | An old spell book revealing new secrets as mastery grows.                                     | 5             |
+| **Emberbane Wand**          | A wand forged in a volcano, channeling molten fury.                                           | 5             |
+| **Frostbite Scepter**       | A scepter carved from glacial ice, capable of summoning blizzards.                            | 5             |
+| **Aegis of the Arcane**     | Heavy armor with ethereal runes, forged to protect against blade and spell.                   | 5             |
+| **Warbringer's Bulwark**    | Plate armor crafted from beast bones and reinforced with dark iron.                           | 5             |
+| **Shadowstalker's Vestments** | Lightweight leather armor offering unparalleled agility and silence.                        | 5             |
+| **Veil of the Arcane Weaver** | Delicate cloth armor enhancing magical abilities while offering minimal protection.          | 5             |
+| **Walter**                  | A mysterious teddy bear with unknown powers.                                                  | 8             |
 
 
-## 6. Potential Advanced Features
-Consider implementing the following advanced features to elevate gameplay:
+
+
+## 6. Advanced Features
+Implemented the following advanced features to elevate gameplay:
+(ALL OF THIS IS MANAGED BY GPT AND OUR STORED GAME STATE)
 - **Questlines and Achievements**:
   - Structured story arcs or objectives that reward players with Shards or exclusive items.
 - **Character Development**:
