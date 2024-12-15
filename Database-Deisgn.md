@@ -2,6 +2,140 @@
 #### Updated Schema as of 28 Nov 2024
 ## Diagram
 
+### USERS Table
+
+| Column Name       | Data Type  | Description                |
+|-------------------|------------|----------------------------|
+| id                | integer    | Primary Key (PK)          |
+| name              | string     | Name                      |
+| password_digest   | string     | Encrypted password        |
+| email             | string     | Email address             |
+| created_at        | datetime   | Creation timestamp        |
+| updated_at        | datetime   | Update timestamp          |
+| session_token     | string     | Session token             |
+| reset_digest      | string     | Password reset digest     |
+| reset_sent_at     | datetime   | Password reset sent time  |
+| uid               | string     | Unique identifier         |
+| shard_balance     | integer    | Shard balance             |
+| profile_image     | string     | Profile image URL         |
+
+---
+
+### FRIENDSHIPS Table
+
+| Column Name   | Data Type  | Description                |
+|---------------|------------|----------------------------|
+| id            | integer    | Primary Key (PK)          |
+| user_id       | integer    | Foreign Key (FK) to USERS |
+| friend_id     | integer    | Foreign Key (FK) to USERS |
+| status        | string     | Friendship status         |
+| created_at    | datetime   | Creation timestamp        |
+| updated_at    | datetime   | Update timestamp          |
+
+---
+
+### CREDIT_CARDS Table
+
+| Column Name        | Data Type  | Description                |
+|--------------------|------------|----------------------------|
+| id                 | integer    | Primary Key (PK)          |
+| user_id            | integer    | Foreign Key (FK) to USERS |
+| card_number_digest | string     | Encrypted card number     |
+| expiration_date    | date       | Expiration date           |
+| cardholder_name    | string     | Name on the card          |
+| billing_address    | text       | Billing address           |
+| created_at         | datetime   | Creation timestamp        |
+| updated_at         | datetime   | Update timestamp          |
+
+---
+
+### PURCHASES Table
+
+| Column Name       | Data Type  | Description                |
+|-------------------|------------|----------------------------|
+| id                | integer    | Primary Key (PK)          |
+| user_id           | integer    | Foreign Key (FK) to USERS |
+| price             | decimal    | Purchase price            |
+| created_at        | datetime   | Creation timestamp        |
+| payment_method    | string     | Payment method            |
+
+---
+
+### STORE Table
+
+| Column Name   | Data Type  | Description                |
+|---------------|------------|----------------------------|
+| id            | integer    | Primary Key (PK)          |
+| name          | string     | Store item name           |
+| description   | text       | Item description          |
+| price         | decimal    | Item price                |
+| created_at    | datetime   | Creation timestamp        |
+| updated_at    | datetime   | Update timestamp          |
+
+---
+
+### USER_STORE_ITEMS Table
+
+| Column Name     | Data Type  | Description                |
+|-----------------|------------|----------------------------|
+| id              | integer    | Primary Key (PK)          |
+| user_id         | integer    | Foreign Key (FK) to USERS |
+| store_item_id   | integer    | Foreign Key (FK) to STORE |
+
+---
+
+### GAMES Table
+
+| Column Name           | Data Type  | Description                |
+|-----------------------|------------|----------------------------|
+| id                   | integer    | Primary Key (PK)          |
+| name                 | string     | Game name                 |
+| context              | text       | Game context              |
+| current_turn         | integer    | Current turn number       |
+| current_turn_user_id | integer    | Foreign Key (FK) to USERS |
+| owner_id             | integer    | Foreign Key (FK) to USERS |
+| join_code            | string     | Code to join the game     |
+| map_size             | string     | Map size                  |
+| player_1_id          | integer    | Foreign Key (FK) to USERS |
+| player_2_id          | integer    | Foreign Key (FK) to USERS |
+| player_3_id          | integer    | Foreign Key (FK) to USERS |
+| player_4_id          | integer    | Foreign Key (FK) to USERS |
+| created_at           | datetime   | Creation timestamp        |
+| updated_at           | datetime   | Update timestamp          |
+
+---
+
+### GAME_USERS Table
+
+| Column Name        | Data Type  | Description                |
+|--------------------|------------|----------------------------|
+| id                 | integer    | Primary Key (PK)          |
+| game_id            | integer    | Foreign Key (FK) to GAMES |
+| user_id            | integer    | Foreign Key (FK) to USERS |
+| health             | integer    | Health points             |
+| equipment          | text       | Player equipment          |
+| current_tile       | integer    | Foreign Key (FK) to TILES |
+| current_tile_id    | integer    | Tile ID                   |
+| created_at         | datetime   | Creation timestamp        |
+| updated_at         | datetime   | Update timestamp          |
+
+---
+
+### TILES Table
+
+| Column Name        | Data Type  | Description                |
+|--------------------|------------|----------------------------|
+| id                 | integer    | Primary Key (PK)          |
+| game_id            | integer    | Foreign Key (FK) to GAMES |
+| x_coordinate       | integer    | X-coordinate              |
+| y_coordinate       | integer    | Y-coordinate              |
+| tile_type          | string     | Type of tile              |
+| image_reference    | string     | Reference to tile image   |
+| spatial_index      | spatial    | Spatial index             |
+| created_at         | datetime   | Creation timestamp        |
+| updated_at         | datetime   | Update timestamp          |
+
+
 ```mermaid
 erDiagram
     USERS {
