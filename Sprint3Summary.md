@@ -96,7 +96,9 @@ Consider implementing the following advanced features to elevate gameplay:
 
 ### **What Went Well**
 
+As a team, we developed greatly in our capability to coordinate as a team. While it wasn't perfect, we were learning to implement all of our strategies in terms of pull requests and workflow. Many of our members had learned how to use the tools of GitHub, rails, and other programs used for the later portion of the class. Our standard of workflow started really increasing our efficiency as a team. Members started creating their own branch, implementing their changes, and then performing a well-documented pull request into our development branch. Other members took the time to ensure the tests were correct and greatly reduced the likelihood of bugs related to merge conflicts or missing changes related to testing. 
 
+In terms of the game itself, many user stories were completed in a holistic manner, allowing for future implementations. While as developers we may not have been perfect in some respects, what was implemented feels very robust with the information we gained in this course. All of our teammates are very proud of what we were able to accomplish this semester and this project.
 
 ---
 
