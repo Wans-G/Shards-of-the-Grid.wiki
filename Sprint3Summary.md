@@ -94,12 +94,12 @@ Implemented the following advanced features to elevate gameplay:
   - Implement character stats or progression that evolves based on gameplay.
 - **World Events**:
   - Periodic events affecting specific grid areas or creating unique encounters.
-- **Multiplayer Chat**:
-  - Enable communication between players on the same server.
-- **Monetized Improved User Experience**:
-  - Introduce more engaging and high-fidelity capabilities through:
-    - Subscriptions.
-    - One-time payment options.
+
+## 7. Friends System
+   - Users can add other users as friends (provided they accept) and easily add them to their games
+
+## 8. Profile Pics
+   - Users can upload their favorite images as a profile pic
 
 
 ---
