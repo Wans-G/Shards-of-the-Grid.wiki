@@ -80,16 +80,42 @@ Consider implementing the following advanced features to elevate gameplay:
 ---
 
 ### **Completed Stories**
-- Game Page - Join a game - #78  
-- Game Page - Create a game - #77  
-
+- BUG: Text Response contains function calls - #128  
+- Game Page - GPT Context Summary - #121  
+- Global - Background Music - #116  
+- Add Friends by Unique Username - #111  
+- [Bug] Arbitrary Shard Purchase Exploit Allows Negative Balances and Account Lockout - #110  
+- Store Page - Purchase History - #66  
+- Game Page - Deaths - #60  
+- Game Page - Shards Button - #55  
+- Game Page - User Icon - #54  
+- Game Page - Image Generation - #53  
+- Game Page - Chat Descriptions Box - #52  
+- Game Page - Teammate Icons - #51  
+- Game Page - Health Bar - #50  
+- Game Page - Page Return Button - #47  
+- Game Page - Legal Compliance - #45  
+- Game Page - Quest Showing - #43  
+- Game Page - Stats Storage - #40  
+- Game Page - User Guide Link - #37  
+- Game Page - Information Display - #36  
+- Game Page - Map Showing - #32  
+- Game Page - Equipment and Item Function - #26  
+- Profile Page - Payment Method Entry - #25  
+- Landing Page - Add a "Leave Game" Button for Joined Games - #26  
 
 
 ---
 
 ### **Features Not Yet Completed**
 
-- Store Page - Currency exchange - #71
+For the scope of the sprint, we completed all of our issues. The following issues are prepped for NEXT sprint and were reach goals to pull from the backlog if needed:
+- Store Page - Spending Limit - #70  
+- Store Page - Purchase Notifications - #69  
+- Store Page - Refund - #68  
+- Store Page - Discounts and Offers - #67  
+- Game Page - Paid Characters - #48  
+- Game Page - Chat - #42  
 
 
 ---
