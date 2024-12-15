@@ -40,7 +40,7 @@ This project is a collaborative effort by the following team members:
 - **Yusuf Halim***:
 - **Ziad Hasabrabu**: 
 - **Bradley Johnson**: 4th Year Computer Science and Engineering student at the University of Iowa College of Engineering
-- **Sheng Wang (Jerry)**: 
+- **Sheng Wang (Jerry)**: Graduate student at the University of Iowa College of Engineering
 
 
 Feel free to explore the pages in the sidebar to learn more about our project, its technical details, and how you can get involved. If you have any questions, please reach out to a team member.
