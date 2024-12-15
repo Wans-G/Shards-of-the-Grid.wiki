@@ -51,6 +51,7 @@
   - "Purchased" with mock money by entering an amount in one of several currencies:
     - Supported currencies: USD, CAD, GBP, Euro, JPY.
     - Use a real-time currency conversion API to convert these amounts to Shards.
+    - This is done by detecting user IP address and using the local currency.
 
 
 ## 5. Shop System
