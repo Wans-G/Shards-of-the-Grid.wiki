@@ -128,6 +128,7 @@ In terms of the game itself, many user stories were completed in a holistic mann
 
 Continuous deployment on the Heroku i3dev server made the deployment process incredibly clean despite us adding more services this sprint on Heroku. The issues we ran into were dealt with early; before the branch even was merged into devel. 
 
+[Database Design](Database-Design)
 
 ---
 
