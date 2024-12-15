@@ -36,7 +36,7 @@ The Shards of the Grid aims to create a role-playing game environment powered by
 ## Team Members
 
 This project is a collaborative effort by the following team members:
-- **Cody Alison**: 
+- **Cody Allison**: Senior Computer Science Engineering student at University of Iowa. 
 - **Yusuf Halim***:
 - **Ziad Hasabrabu**: 
 - **Bradley Johnson**: 4th Year Computer Science and Engineering student at the University of Iowa College of Engineering
