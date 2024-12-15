@@ -139,7 +139,7 @@ Our project employs a comprehensive testing strategy combining **Behavior-Driven
 
 - **TDD with RSpec**: For unit testing, we utilize **RSpec** to drive the development of individual components. This ensures that each part of the application functions correctly in isolation, promoting modularity and maintainability.
 
-Through this combined approach, we have achieved a **C0 (Statement) coverage of 90%** using **SimpleCov**. C0 coverage measures the percentage of executable lines of code that are executed during the tests, providing a baseline assurance that the majority of the codebase is tested.
+Through this combined approach, we have achieved a **C0 (Statement) coverage of 88.93%** using **SimpleCov**. C0 coverage measures the percentage of executable lines of code that are executed during the tests, providing a baseline assurance that the majority of the codebase is tested.
 
 ### **Coverage Report**
 
