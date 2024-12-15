@@ -1,8 +1,81 @@
 ## Iteration Summary
 
-For sprint 3,
+# SaaS Game Infrastructure Requirements
 
-Here's what we've completed so far:
+## 1. User Authentication and Account Management
+- **Implement a login and signup screen**.
+- **Each user must have an account**.
+- **Features to consider:**
+  - Session management.
+  - Password hashing.
+  - Profile customization.
+
+
+## 2. Game Mechanics and Grid Exploration
+- **Multiple game instances**:
+  - Allow the creation of separate worlds (e.g., current grid position, items, stats).
+- **Clickable grid**:
+  - Minimum size: 6x6.
+  - Each grid square represents a unique location within the game world.
+- **Grid navigation**:
+  - Users start at position `(0, 0)`.
+  - Users can navigate the grid freely, discovering content and interacting with various features.
+  - **Movement rules**:
+    - Moving to adjacent squares is free.
+    - Moving to non-adjacent squares costs at least **0.25 Shards** (dynamic costs may apply).
+- **Grid content generation**:
+  - Content for each grid position should be generated using an API call to an external service.
+  - Content (e.g., stories, images) must remain consistent for all users once revealed.
+- **Shard earning**:
+  - Incorporate mechanics to earn Shards through gameplay elements like:
+    - Quests.
+    - Challenges.
+    - Other events (creative flexibility encouraged).
+- **Shared experience**:
+  - If multiple players interact with the same grid location, they must all have the same experience.
+
+
+## 3. Game Servers (Instances of a Game) and Multiplayer Functionality
+- **Game servers**:
+  - Allow users to create new instances of the game (referred to as "game servers").
+  - Each server may have unique settings, enabling varied gameplay experiences.
+- **Server browser page**:
+  - Include a page to view and search available game servers.
+
+
+## 4. Currency System: "Shards"
+- **Value**:
+  - Shards are valued at **0.75 USD per Shard**.
+- **Shard acquisition**:
+  - Earned through gameplay as defined in the game mechanics.
+  - "Purchased" with mock money by entering an amount in one of several currencies:
+    - Supported currencies: USD, CAD, GBP, Euro, JPY.
+    - Use a real-time currency conversion API to convert these amounts to Shards.
+
+
+## 5. Shop System
+- **Shop functionality**:
+  - Allow users to spend Shards on items that enhance gameplay.
+  - **Item effects**:
+    - Impact navigation or exploration.
+    - Provide strategic advantages (e.g., access to new grid areas or boosts for in-game actions).
+
+
+## 6. Potential Advanced Features
+Consider implementing the following advanced features to elevate gameplay:
+- **Questlines and Achievements**:
+  - Structured story arcs or objectives that reward players with Shards or exclusive items.
+- **Character Development**:
+  - Implement character stats or progression that evolves based on gameplay.
+- **World Events**:
+  - Periodic events affecting specific grid areas or creating unique encounters.
+- **Multiplayer Chat**:
+  - Enable communication between players on the same server.
+- **Monetized Improved User Experience**:
+  - Introduce more engaging and high-fidelity capabilities through:
+    - Subscriptions.
+    - One-time payment options.
+
 
 ---
 
