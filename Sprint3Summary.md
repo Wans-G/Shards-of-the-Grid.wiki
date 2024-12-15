@@ -128,7 +128,8 @@ This directory is committed to the Git repository to ensure that the coverage me
 
 ### **Challenges This Sprint**
 
-
+It was quite difficult to meet all milestones and expectations for this project while finals and other course projects came into full swing with finals week. The channels system was quite difficult to set up so that events would trigger asynchronously on all players of a game. To resolve this issue, multiple team members pulled multiple all-nighters and near all-night coding sessions during the sprint. 
+ 
 ---
 
 ### **Screenshots**
