@@ -3,12 +3,12 @@
 # SaaS Game Infrastructure Requirements
 
 ## 1. User Authentication and Account Management
-- **Implement a login and signup screen**.
-- **Each user must have an account**.
-- **Features to consider:**
+Our site has:
   - Session management.
   - Password hashing.
   - Profile customization.
+  - 0auth sign in
+  - Forgot password email system
 
 
 ## 2. Game Mechanics and Grid Exploration
