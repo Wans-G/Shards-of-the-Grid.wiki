@@ -167,3 +167,8 @@ As a result of our teams hard work and dedication, we were able to meet ALL proj
 
 ### **Screenshots**
 ![Screenshot from 2024-12-15 02-56-47](https://github.com/user-attachments/assets/aa5d2cda-8f7b-4672-b46e-92a9f350d7d7)
+![image](https://github.com/user-attachments/assets/8a10a825-b2db-4382-be0d-96f83a43b2fe)
+![image](https://github.com/user-attachments/assets/ea1ca180-a06c-4fba-b8dd-573e6b18a2c2)
+![image](https://github.com/user-attachments/assets/8126b1b7-d039-43b2-8b5e-c9a0b815864d)
+
+
