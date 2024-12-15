@@ -161,3 +161,4 @@ It was quite difficult to meet all milestones and expectations for this project 
 ---
 
 ### **Screenshots**
+![Screenshot from 2024-12-15 02-56-47](https://github.com/user-attachments/assets/aa5d2cda-8f7b-4672-b46e-92a9f350d7d7)
