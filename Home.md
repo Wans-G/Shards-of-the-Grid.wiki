@@ -33,16 +33,4 @@ The Shards of the Grid aims to create a role-playing game environment powered by
 - Ensuring game continuity through robust server-side state management.
 - Providing an enjoyable multiplayer experience where each player's actions influence the game's progression.
 
-## Team Members
-
-This project is a collaborative effort by the following team members:
-- **Cody Allison**: Senior Computer Science Engineering student at University of Iowa. 
-- **Yusuf Halim***:
-- **Ziad Hasabrabu**: 
-- **Bradley Johnson**: 4th Year Computer Science and Engineering student at the University of Iowa College of Engineering
-- **Sheng Wang (Jerry)**: Graduate student at the University of Iowa College of Engineering
-
-
-Feel free to explore the pages in the sidebar to learn more about our project, its technical details, and how you can get involved. If you have any questions, please reach out to a team member.
-
 Thank you for visiting our wiki!
